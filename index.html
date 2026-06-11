@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATK Group S.A.S. | Ingeniería Civil y Construcción</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#e7eefe",
+                        "on-background": "#151c27",
+                        "on-surface-variant": "#3f4944",
+                        "on-tertiary-container": "#c0c7dc",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#d3daea",
+                        "on-secondary-fixed": "#191c1d",
+                        "primary-fixed": "#a6f2d1",
+                        "on-primary-container": "#8bd6b7",
+                        "on-secondary-fixed-variant": "#454748",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#00513b",
+                        "secondary-container": "#e1e3e4",
+                        "surface-container-low": "#f0f3ff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#dce2f3",
+                        "on-tertiary-fixed": "#141b2b",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#dce2f3",
+                        "surface-bright": "#f9f9ff",
+                        "on-tertiary-fixed-variant": "#404758",
+                        "tertiary-fixed-dim": "#c0c6db",
+                        "tertiary": "#353c4c",
+                        "secondary": "#5c5f60",
+                        "surface": "#f9f9ff",
+                        "inverse-surface": "#2a313d",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#151c27",
+                        "surface-tint": "#1b6b51",
+                        "primary-fixed-dim": "#8bd6b6",
+                        "on-secondary-container": "#626566",
+                        "on-primary-fixed": "#002116",
+                        "tertiary-container": "#4c5364",
+                        "primary": "#004532",
+                        "inverse-primary": "#8bd6b6",
+                        "tertiary-fixed": "#dce2f7",
+                        "background": "#f9f9ff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#e1e3e4",
+                        "outline-variant": "#bec9c2",
+                        "surface-container-high": "#e2e8f8",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#065f46",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#c5c7c8",
+                        "outline": "#6f7973"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "max-width": "1280px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Montserrat"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary">
+<!-- Section 1: Header (TopNavBar) -->
+<header class="w-full sticky top-0 z-50 bg-surface border-b border-outline-variant">
+<nav class="flex justify-between items-center max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-4">
+<div class="text-headline-md font-headline-md text-primary">
+                ATK Group S.A.S.
+            </div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-body-md text-primary border-b-2 border-primary pb-1 transition-colors duration-200" href="#inicio">Inicio</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#nosotros">Nosotros</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#servicios">Servicios</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contacto">Contacto</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-lg font-label-sm hover:opacity-90 transition-all" href="#contacto">
+                    Cotizar Proyecto
+                </a>
+<button class="md:hidden text-primary p-2" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Mobile Menu -->
+<div class="hidden md:hidden bg-surface absolute w-full left-0 border-b border-outline-variant shadow-lg animate-in slide-in-from-top duration-300" id="mobile-menu">
+<div class="flex flex-col p-4 space-y-4">
+<a class="font-body-md text-primary font-bold" href="#inicio">Inicio</a>
+<a class="font-body-md text-on-surface-variant" href="#nosotros">Nosotros</a>
+<a class="font-body-md text-on-surface-variant" href="#servicios">Servicios</a>
+<a class="font-body-md text-on-surface-variant" href="#contacto">Contacto</a>
+<a class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-sm text-center" href="#contacto">Cotizar Proyecto</a>
+</div>
+</div>
+</header>
+<!-- Section 2: Hero (Inicio) -->
+<section class="relative h-[85vh] flex items-center overflow-hidden" id="inicio">
+<div class="absolute inset-0 z-0">
+<img alt="Civil Engineering Excellence" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLiz3OvRxSKAIOfXI3OgV81NITmAbA1h-jfPlmZNKIN90luA82Rk4gTUnJjmO-iY8EypkqQo1UvA_FN46Ak-xa6RJ0umybM-sO0S1e-69crYN7iIrWXhaJteSV2kRzuWF5amzzrH4eMDOc12QtuegRmM1lB-srgzxZqs_U9uwA4eTPpq_4Blh_AMD2Tn1ipGzQ2z5enellfGnovtAG9gzPwOqJbEs7LPSYwPoizBB-BHKfkFyba20jYPq6a8eIBeaStedckpTJ5_I"/>
+<div class="absolute inset-0 bg-gradient-to-r from-on-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-2xl reveal">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary mb-6">
+                    ATK Group S.A.S.
+                </h1>
+<p class="font-body-lg text-body-lg text-white/90 mb-8 max-w-lg">
+                    Diseño, consultoría y construcción de obra civil con rigor técnico y excelencia profesional.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-sm hover:translate-y-[-2px] transition-transform shadow-lg" href="#servicios">
+                        Explorar Proyectos
+                    </a>
+<a class="border-2 border-white text-white px-8 py-4 rounded-lg font-label-sm hover:bg-white hover:text-primary transition-all" href="#contacto">
+                        Contáctanos
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: About Us (Nosotros) -->
+<section class="py-24 bg-surface" id="nosotros">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="reveal">
+<span class="text-primary font-label-sm uppercase tracking-widest mb-4 block">Nuestra Trayectoria</span>
+<h2 class="font-headline-md text-headline-md text-on-background mb-6">
+                        Más de 10 años de experiencia en infraestructura
+                    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                        En ATK Group S.A.S. transformamos visiones en realidades estructurales. Nuestra firma se destaca por integrar la ingeniería de precisión con una gestión de proyectos eficiente, garantizando la sostenibilidad y seguridad en cada obra.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="bg-primary-container p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">architecture</span>
+</div>
+<div>
+<h4 class="font-label-sm text-on-background">Jafet Triana Isaza</h4>
+<p class="font-body-md text-on-surface-variant">Representante Legal</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="bg-primary-container p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">engineering</span>
+</div>
+<div>
+<h4 class="font-label-sm text-on-background">Carolina Alegría Calambas</h4>
+<p class="font-body-md text-on-surface-variant">Directora de Proyectos</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative reveal h-[500px]">
+<img alt="Corporate Building Architecture" class="w-full h-full object-cover rounded-xl shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpsqoBip0Q6DG8rHbAVxpP9SIMNfBL3oYDwEYE0p0HNtml9_jKik7RwQZdDsAa86Q8IjL1xN-M1nedoM5mfthzZRJJ9qxGbaw8jn4pvvJQ0c18OQvEderqfQeeYKVno8z1mEqHHVw-W2d7AzdGpjDLSyteFE-wyCDIDVBVJujsWBT55_Ru35R55hpt9powNmN1-MvOBTlSjagieLxMO5Z8m6V9wR4q7QWPXcmW7fEuG00Vs_34eaPHTbP6TM5MZxx09FZV7yJn2nM"/>
+<div class="absolute -bottom-8 -left-8 bg-primary p-8 rounded-lg shadow-xl hidden lg:block">
+<p class="text-on-primary font-display-lg text-display-lg-mobile">10+</p>
+<p class="text-primary-fixed font-label-sm">Años de Excelencia</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Services (Servicios) -->
+<section class="py-24 bg-surface-container-low" id="servicios">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop text-center mb-16 reveal">
+<span class="text-primary font-label-sm uppercase tracking-widest mb-4 block">Nuestras Capacidades</span>
+<h2 class="font-headline-md text-headline-md text-on-background">Servicios de Ingeniería Integral</h2>
+</div>
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service 1 -->
+<div class="bg-surface p-8 border border-outline-variant hover:border-primary transition-all group reveal h-full flex flex-col">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">design_services</span>
+<h3 class="font-headline-md text-on-background mb-4">Diseño y Consultoría</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-grow">
+                    Planificación técnica detallada y asesoría experta para asegurar la viabilidad de sus proyectos estructurales.
+                </p>
+<div class="mt-auto pt-4">
+<img alt="Technical Architectural Blueprints" class="w-full h-32 object-cover grayscale group-hover:grayscale-0 transition-all rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0n7pi91DziBOLUSZArXc4yGG0q2VkDzPpLslB3Q_dImJsnBxB6wsIQpuEi9yhvbP-SCin_s8S0AuST9sCKJW0-C8xezqCXqtanRhViDdl08dswovj46LYb6LVwe5WsxAALjN2HNtDLLRwY-4-KD48NrFnR0AVmST3jsdkZqjEvgSFOeR5_rTFtfRWToJlchBh_PLiGGU2zoHLBMTyHV1ImcV5R9oTfFnkplz7RqG0W1HJOluMQaMRGG82rHHGwbWzEl4-fnu2ako"/>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface p-8 border border-outline-variant hover:border-primary transition-all group reveal h-full flex flex-col">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">apartment</span>
+<h3 class="font-headline-md text-on-background mb-4">Construcción de Obra Civil</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-grow">
+                    Ejecución de obras con los más altos estándares de calidad, seguridad y cumplimiento de cronogramas.
+                </p>
+<div class="mt-auto h-32 bg-primary-container/20 rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-6xl opacity-20">construction</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface p-8 border border-outline-variant hover:border-primary transition-all group reveal h-full flex flex-col">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">traffic</span>
+<h3 class="font-headline-md text-on-background mb-4">Infraestructura y Gestión</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-grow">
+                    Desarrollo de infraestructura vial y urbana, gestionando cada etapa desde la licitación hasta la entrega.
+                </p>
+<div class="mt-auto h-32 bg-primary-container/20 rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-6xl opacity-20">assignment</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Experience & Commitment -->
+<section class="py-24 bg-primary text-on-primary">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="md:w-1/2 reveal">
+<h2 class="font-display-lg-mobile md:font-headline-md text-on-primary mb-8">Rigor Técnico y Compromiso Inquebrantable</h2>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<p class="font-display-lg text-primary-fixed mb-1">100%</p>
+<p class="font-label-sm text-on-primary-container">Cumplimiento Legal</p>
+</div>
+<div>
+<p class="font-display-lg text-primary-fixed mb-1">ISO</p>
+<p class="font-label-sm text-on-primary-container">Estándares de Calidad</p>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 font-body-lg text-on-primary-container reveal">
+<p class="mb-6">
+                        Nuestra metodología de trabajo se basa en la transparencia y la precisión. Cada cálculo, cada material y cada proceso es supervisado bajo estrictos protocolos de ingeniería civil.
+                    </p>
+<p>
+                        Entendemos que la infraestructura es el esqueleto del progreso; por ello, nos comprometemos con obras que perduren y aporten valor a la comunidad.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Contact -->
+<section class="py-24 bg-surface-container-highest" id="contacto">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-surface rounded-2xl shadow-2xl overflow-hidden flex flex-col lg:flex-row reveal">
+<div class="lg:w-2/5 bg-on-background p-12 text-white flex flex-col justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md mb-6">Hablemos de su próximo proyecto</h2>
+<p class="font-body-md text-on-tertiary-container mb-12">Nuestro equipo está listo para asesorarlo en sus necesidades de ingeniería civil y construcción.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-fixed">mail</span>
+<span>atkgroup.sas@gmail.com</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-fixed">location_on</span>
+<span data-location="Colombia">Cali Colombia</span>
+</div>
+</div>
+</div>
+<div class="mt-12 flex gap-4">
+<a class="bg-primary-container text-primary px-6 py-3 rounded-lg font-label-sm flex items-center gap-2 hover:bg-primary-fixed transition-colors" href="https://wa.me/573150270651" target="_blank">
+<span class="material-symbols-outlined text-sm">chat</span> Cotizar con Carolina
+                        </a>
+<a class="bg-primary-container text-primary px-6 py-3 rounded-lg font-label-sm flex items-center gap-2 hover:bg-primary-fixed transition-colors" href="https://wa.me/573226142702" target="_blank">
+<span class="material-symbols-outlined text-sm">chat</span> Cotizar con Jafet
+                        </a>
+</div>
+</div>
+<div class="lg:w-3/5 p-12">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6" action="https://formspree.io/f/mdavlenr" method="POST">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-on-surface-variant">Nombre Completo</label>
+<input type="text" name="nombre" class="bg-surface-container border border-outline-variant p-3 rounded-lg focus:ring-2 focus:ring-primary focus:outline-none transition-all" placeholder="Su nombre" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-on-surface-variant">Correo Electrónico</label>
+<input type="email" name="email" class="bg-surface-container border border-outline-variant p-3 rounded-lg focus:ring-2 focus:ring-primary focus:outline-none transition-all" placeholder="email@ejemplo.com" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-sm text-on-surface-variant">Tipo de Proyecto</label>
+<select name="proyecto" class="bg-surface-container border border-outline-variant p-3 rounded-lg focus:ring-2 focus:ring-primary focus:outline-none transition-all">
+<option>Consultoría</option>
+<option>Obra Civil</option>
+<option>Infraestructura</option>
+<option>Otros</option>
+</select>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-sm text-on-surface-variant">Mensaje</label>
+<textarea name="mensaje" class="bg-surface-container border border-outline-variant p-3 rounded-lg focus:ring-2 focus:ring-primary focus:outline-none transition-all" placeholder="Describa su proyecto..." required="" rows="4"></textarea>
+</div>
+<button class="md:col-span-2 bg-primary text-on-primary py-4 rounded-lg font-label-sm hover:opacity-90 transition-all flex items-center justify-center gap-2" type="submit">
+                            Enviar Solicitud <span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Footer -->
+<footer class="bg-surface-container-highest border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<div class="flex flex-col gap-4">
+<div class="text-headline-md font-headline-md text-primary">ATK Group S.A.S.</div>
+<p class="font-body-md text-on-surface-variant">Excelencia en ingeniería civil y construcción para el desarrollo de proyectos de alto impacto.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-primary font-bold">Enlaces</h4>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#contacto">Contacto</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-primary font-bold">Contacto Directo</h4>
+<div class="space-y-2 text-on-surface-variant font-label-sm">
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">phone</span> +57 315 027 0651
+                    </p>
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">mail</span> atkgroup.sas@gmail.com
+                    </p>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant py-8">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-sm text-on-secondary-fixed-variant">
+                    © 2024 ATK Group S.A.S. - Ingeniería Civil y Construcción. Todos los derechos reservados.
+                </p>
+<div class="flex gap-6 font-label-sm text-on-secondary-fixed-variant">
+<a class="hover:text-primary transition-all" href="#">Privacidad</a>
+<a class="hover:text-primary transition-all" href="#">Términos</a>
+<a class="hover:text-primary transition-all" href="#">Representación Legal</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Reveal animations on scroll
+        const reveals = document.querySelectorAll('.reveal');
+        
+        const revealOnScroll = () => {
+            reveals.forEach(reveal => {
+                const windowHeight = window.innerHeight;
+                const revealTop = reveal.getBoundingClientRect().top;
+                const revealPoint = 150;
+                
+                if (revealTop < windowHeight - revealPoint) {
+                    reveal.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        // Initial check
+        revealOnScroll();
+
+        // Smooth scroll adjustment for sticky header
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: "smooth"
+                    });
+                }
+            });
+        });
+    </script>
+</body></html>
